@@ -4,7 +4,7 @@ Static one-page site for **Vera Pagos**, a Colombian *pagadora* that receives U.
 
 - `index.html` — the whole site (HTML + CSS + JS inline). Bilingual: Spanish by default, EN toggle in the header.
 - Always renders in light mode (Apple-style), regardless of the visitor's system theme.
-- Links to the sister company [Green Room Global](https://greenroomglobal.co) for U.S. company formation and taxes.
+- Links to the sister company [Greenroom Global](https://greenroomglobal.co) for U.S. company formation and taxes.
 
 ## Before launch
 
